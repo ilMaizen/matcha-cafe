@@ -1,0 +1,154 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Matcha Cafe</title>
+  </head>
+  <body>
+    <header class="bg-green-950 sticky top-0 z-50">
+        <nav class="text-green-50 w-11/12 md:container mx-auto py-4 flex justify-between items-center">
+            <a href="" class="text-3xl font-bold">Matcha Cafe</a>
+            <ul class="menu hidden md:flex md:bg-green-950 md:relative md:top-0 md:divide-y-0 md:w-auto">
+                <li class="px-7 py-2 md:py-1 hover:text-gray-500"><a href="#services">Layanan</a></li>
+                <li class="px-7 py-2 md:py-1 hover:text-gray-500"><a href="#portofolio">Menu</a></li>
+                <li class="px-7 py-2 md:py-1 hover:text-gray-500"><a href="#about">Tentang Kami</a></li>
+                <li class="px-7 py-2 md:py-1 hover:text-gray-500 md:hover:text-white"><a href="" class="md:border-2 md:border-yellow-100 md:py-2 md:px-5 md:rounded-xl md:hover:bg-yellow-200 text-white">Mulai Sekarang</a></li>
+            </ul>
+            <button class="hamburger-menu text-2xl md:hidden">
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-solid fa-xmark hidden"></i>
+            </button>
+        </nav> 
+    </header>
+      
+    <section class="bg-green-950">
+        <div class="container mx-auto text-center text-green-50 h-screen flex items-center justify-center">
+            <div class="mx-auto w-11/12 md:w-2/4">
+                <h3 class="text-4xl md:text-5xl font-bold text-center mb-5 leading-tight">Dibuat untuk memanjakan, disajikan dengan sepenuh hati</h3>
+                <p class="text-green-50/80 mb-8">Nikmati kelezatan matcha autentik pilihan yang dipadukan dengan bahan-bahan berkualitas tinggi untuk menemani setiap momen berharga Anda.</p>
+                <a href="#portofolio" class="bg-yellow-100 text-green-600 py-3 px-6 rounded-xl font-medium hover:bg-yellow-300 transition-all">Lihat Semua Menu</a>
+            </div>
+        </div>
+     </section>
+
+     <section id="services" class="bg-green-50 py-16 md:py-24">
+        <div class="w-11/12 md:container mx-auto">
+            <h3 class="text-4xl md:text-5xl font-bold text-center mb-5">Layanan Kami</h3>
+            <p class="text-gray-500 text-center mb-12">Kami berkomitmen memberikan pengalaman terbaik melalui berbagai layanan unggulan kami.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-5 py-8 px-8 bg-white rounded-xl items-center sm:items-start text-center sm:text-left">
+                    <img src="fto/bahan.jpeg" alt="Bahan Premium" class="w-24 h-24 object-cover rounded-lg">
+                    <div>
+                        <h4 class="text-2xl font-bold mb-3">Bahan Premium</h4>
+                        <p class="text-gray-500 mb-4 text-sm md:text-base">Kami hanya menggunakan bubuk matcha asli berkualitas tinggi yang diimpor langsung untuk menjaga cita rasa otentik yang khas.</p>
+                        <a href="" class="text-green-700 font-semibold hover:text-gray-500 text-sm">baca selengkapnya &rarr;</a>
+                    </div>
+                </div>
+
+                 <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-5 py-8 px-8 bg-white rounded-xl items-center sm:items-start text-center sm:text-left">
+                    <img src="fto/suasana.jpeg" alt="Suasana" class="w-24 h-24 object-cover rounded-lg">
+                    <div>
+                        <h4 class="text-2xl font-bold mb-3">Suasana Nyaman</h4>
+                        <p class="text-gray-500 mb-4 text-sm md:text-base">Kafe kami dirancang dengan konsep estetik dan tenang, sangat cocok untuk bersantai, bekerja, atau berkumpul bersama teman.</p>
+                        <a href="" class="text-green-700 font-semibold hover:text-gray-500 text-sm">baca selengkapnya &rarr;</a>
+                    </div>
+                </div>
+
+                 <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-5 py-8 px-8 bg-white rounded-xl items-center sm:items-start text-center sm:text-left">
+                    <img src="fto/custome.jpeg" alt="Custom" class="w-24 h-24 object-cover rounded-lg">
+                    <div>
+                        <h4 class="text-2xl font-bold mb-3">Pesanan Kustom</h4>
+                        <p class="text-gray-500 mb-4 text-sm md:text-base">Anda bisa menyesuaikan tingkat kemanisan dan jenis susu sesuai selera serta kebutuhan diet Anda.</p>
+                        <a href="" class="text-green-700 font-semibold hover:text-gray-500 text-sm">baca selengkapnya &rarr;</a>
+                    </div>
+                </div>
+
+                 <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-5 py-8 px-8 bg-white rounded-xl items-center sm:items-start text-center sm:text-left">
+                    <img src="fto/pelayanan.jpeg" alt="Pelayanan" class="w-24 h-24 object-cover rounded-lg">
+                    <div>
+                        <h4 class="text-2xl font-bold mb-3">Pelayanan Ramah</h4>
+                        <p class="text-gray-500 mb-4 text-sm md:text-base">Barista kami yang berpengalaman siap menyajikan setiap hidangan dengan ramah dan penuh kehangatan.</p>
+                        <a href="" class="text-green-700 font-semibold hover:text-gray-500 text-sm">baca selengkapnya &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+     </section>
+      
+    <section id="portofolio" class="py-16 md:py-24 bg-white">
+        <h3 class="text-4xl md:text-5xl font-bold text-center mb-5">Daftar Menu</h3>
+        <p class="text-gray-500 mb-12 text-center">Jelajahi berbagai varian hidangan penutup dan minuman matcha favorit kami.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 w-11/12 md:container mx-auto gap-6">
+
+            <div class="shadow-lg rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                <a href="">
+                <img src="fto/pancake.jpeg" alt="Pancake" class="w-full h-56 object-cover">
+                <div class="py-4 px-5 bg-white">
+                    <h4 class="text-center font-bold text-gray-800">Matcha Souffle Pancake</h4>
+                </div>
+                </a>
+            </div>
+
+            <div class="shadow-lg rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                <a href="">
+                <img src="fto/mochi.jpeg" alt="Mochi" class="w-full h-56 object-cover">
+                <div class="py-4 px-5 bg-white">
+                    <h4 class="text-center font-bold text-gray-800">Mochi Matcha</h4>
+                </div>
+                </a>
+            </div>
+
+            <div class="shadow-lg rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                <a href="">
+                <img src="fto/cake.jpeg" alt="Cake" class="w-full h-56 object-cover">
+                <div class="py-4 px-5 bg-white">
+                    <h4 class="text-center font-bold text-gray-800">Kue Matcha</h4>
+                </div>
+                </a>
+            </div>
+
+            <div class="shadow-lg rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                <a href="">
+                <img src="fto/WhatsApp Image 2025-12-08 at 21.09.55.jpeg" alt="Churros" class="w-full h-56 object-cover">
+                <div class="py-4 px-5 bg-white">
+                    <h4 class="text-center font-bold text-gray-800">Churros Matcha</h4>
+                </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about" class="py-16 md:py-24 bg-green-50">
+        <div class="w-11/12 md:container mx-auto flex flex-col md:flex-row space-y-8 md:space-y-0 md:space-x-12 items-center">
+            <img src="fto/WhatsApp Image 2025-12-08 at 21.19.35.jpeg" class="w-full sm:w-2/3 md:w-1/3 rounded-2xl shadow-md object-cover" alt="Tentang Kami">
+            <div class="w-full md:w-2/3 text-center md:text-left">
+                <p class="text-green-700 font-semibold mb-2">Selamat Datang di Dunia Matcha.</p>
+                <h3 class="text-4xl md:text-5xl font-bold mb-5 text-gray-900">Tentang Matcha Cafe</h3>
+                <p class="mb-4 text-gray-600 text-sm md:text-base">Matcha Cafe berdiri atas dasar kecintaan kami terhadap teh hijau khas Jepang yang kaya akan manfaat. Kami percaya bahwa setiap cangkir matcha dan setiap gigitan hidangan penutup yang kami sajikan memiliki cerita tersendiri.</p>
+                <p class="mb-6 pb-6 border-b border-gray-300 text-gray-600 text-sm md:text-base">Kami berkomitmen untuk terus berinovasi dalam menghadirkan menu-menu berbasis matcha yang unik tanpa menghilangkan cita rasa tradisionalnya. Kunjungi kami dan temukan ketenangan di setiap sudut ruang kami.</p>
+                
+                <ul class="flex flex-wrap justify-center md:justify-start gap-5 text-gray-700">
+                    <li class="hover:text-green-700"><a href=""><i class="fa-brands fa-tiktok"></i> Tiktok</a></li>
+                    <li class="hover:text-pink-600"><a href=""><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                    <li class="hover:text-blue-400"><a href=""><i class="fa-brands fa-twitter"></i> Twitter</a></li>
+                    <li class="hover:text-red-600"><a href=""><i class="fa-brands fa-youtube"></i> Youtube</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-6 text-center font-bold bg-green-950 text-white border-t border-green-900">
+        &copy; Matcha Cafe
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
